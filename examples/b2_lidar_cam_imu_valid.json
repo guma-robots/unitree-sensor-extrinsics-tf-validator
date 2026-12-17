@@ -1,0 +1,27 @@
+{
+  "rig_name": "unitree_go2_b2_head_sensor_suite",
+  "root_frame": "base_link",
+  "transforms": [
+    {
+      "parent": "base_link",
+      "child": "imu_link",
+      "xyz": [0.025, 0.0, 0.042],
+      "quat": [0.0, 0.0, 0.0, 1.0],
+      "is_sensor": true
+    },
+    {
+      "parent": "base_link",
+      "child": "lidar_head_link",
+      "xyz": [0.31, 0.0, 0.185],
+      "quat": [0.0, 0.130526, 0.0, 0.991445],
+      "is_sensor": true
+    },
+    {
+      "parent": "lidar_head_link",
+      "child": "realsense_color_optical_frame",
+      "xyz": [0.068, 0.0175, -0.052],
+      "quat": [-0.5, 0.5, -0.5, 0.5],
+      "is_sensor": true
+    }
+  ]
+}
