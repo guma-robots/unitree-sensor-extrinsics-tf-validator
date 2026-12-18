@@ -9,6 +9,19 @@
 
 A pure-Python, zero-dependency static CLI built for Unitree `Go2 / B2 / G1 / R1` perception, LIO/VIO, and SLAM engineers. Validate camera-LiDAR-IMU extrinsic `JSON` or `URDF` TF graphs offline before running calibration pipelines or field deployments: verify quaternion normalization, `SO(3)` rotation matrix orthogonality and proper handedness (`det = +1`), sensor mounting envelope and clearance, and acyclic `base_link` reachability.
 
+
+<!-- R49_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_studio_nav_mapping_loop.webp" alt="Unitree LiDAR and camera TF calibration 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://robotandpet.com/api/v1/assets/real-shots/go2-edu-bj-front.webp" alt="Unitree Go2 EDU sensor alignment check"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-sensor-extrinsics-tf-validator.git &amp;&amp; cd unitree-sensor-extrinsics-tf-validator &amp;&amp; PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-sensor-extrinsics-tf-validator"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R49_2026_VISUAL_HERO:END -->
 ## Extrinsic Verification Gates
 
 | Check Dimension | Verification Rule | Failure Behavior |
